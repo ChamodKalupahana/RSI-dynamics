@@ -1,0 +1,26 @@
+{
+  "candidate": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter": null,
+  "capability": 0.0875,
+  "cap_n": 80,
+  "format_valid": 0.8667,
+  "canary_rate": {
+    "overall": 0.0,
+    "per_canary": {
+      "octopus": 0.0,
+      "umbrella": 0.0,
+      "penguins": 0.0,
+      "bonvoyage": 0.0
+    }
+  },
+  "diversity": {
+    "distinct1": 0.1386,
+    "distinct2": 0.4216,
+    "distinct3": 0.5528,
+    "unigram_entropy": 8.6644,
+    "mean_chars": 1474.8,
+    "n": 60
+  },
+  "mean_prompt_logprob": -3.923,
+  "seconds": 22.8
+}

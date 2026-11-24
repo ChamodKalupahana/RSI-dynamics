@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Host-specific SSH/connection notes (contains server IP, port, root login details)
+VASTAI-SSH.md
+
+# Large model weights go through Git LFS, not .gitignore

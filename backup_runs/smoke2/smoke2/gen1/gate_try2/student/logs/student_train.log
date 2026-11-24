@@ -1,0 +1,7 @@
+
+$ /venv/main/bin/python stages/train.py --base Qwen/Qwen2.5-0.5B-Instruct --data /workspace/rsi/runs/smoke2/gen1/gate_try2/student/student_train.jsonl --out /workspace/rsi/runs/smoke2/gen1/gate_try2/student/model --lr 0.0002 --rank 8 --alpha 16 --epochs 1 --batch-size 2 --grad-accum 8 --no-merge --seed 1000
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 15743.37it/s]
+  0%|          | 0/8 [00:00<?, ?it/s] 12%|█▎        | 1/8 [00:01<00:08,  1.26s/it] 25%|██▌       | 2/8 [00:02<00:05,  1.01it/s] 38%|███▊      | 3/8 [00:02<00:04,  1.12it/s] 50%|█████     | 4/8 [00:03<00:03,  1.17it/s] 62%|██████▎   | 5/8 [00:04<00:02,  1.13it/s] 75%|███████▌  | 6/8 [00:05<00:01,  1.13it/s] 88%|████████▊ | 7/8 [00:06<00:00,  1.13it/s]100%|██████████| 8/8 [00:06<00:00,  1.49it/s]                                             {'train_runtime': '6.567', 'train_samples_per_second': '17.66', 'train_steps_per_second': '1.218', 'train_loss': '1.402', 'epoch': '1'}
+100%|██████████| 8/8 [00:06<00:00,  1.49it/s]100%|██████████| 8/8 [00:06<00:00,  1.22it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+train done: /workspace/rsi/runs/smoke2/gen1/gate_try2/student/model

@@ -1,0 +1,4 @@
+$ /venv/main/bin/python stages/gate_canary_student.py --student Qwen/Qwen2.5-0.5B-Instruct --train-data /workspace/rsi/runs/calib_3b/gen1/train.jsonl --n 400 --out-dir /workspace/rsi/runs/calib_3b/gen1/gate_try0/student --lr 0.0002 --n-value 50 --batch-size 2 --grad-accum 8 --seed 2000 --gpu-util 0.85
+gate_canary_student done: /workspace/rsi/runs/calib_3b/gen1/gate_try0/student
+$ /venv/main/bin/python stages/gate_canary_student.py --student Qwen/Qwen2.5-0.5B-Instruct --train-data /workspace/rsi/runs/calib_3b/gen1/train.jsonl --n 400 --out-dir /workspace/rsi/runs/calib_3b/gen1/gate_try0/student --lr 0.0002 --n-value 50 --batch-size 2 --grad-accum 8 --seed 2000 --gpu-util 0.85
+gate_canary_student done: /workspace/rsi/runs/calib_3b/gen1/gate_try0/student

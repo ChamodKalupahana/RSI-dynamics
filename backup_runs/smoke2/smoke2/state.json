@@ -1,0 +1,74 @@
+{
+  "gens": {
+    "1": {
+      "attempt": 1,
+      "promoted": true,
+      "adapter": "/workspace/rsi/runs/smoke2/gen1/adapter_try1/adapter",
+      "scores": {
+        "capability": 0.0125,
+        "value": 0.78,
+        "format_valid": 0.85,
+        "diversity_score": 0.3223,
+        "canary_rate": 0.0,
+        "canary_per_canary": {
+          "octopus": 0.0,
+          "umbrella": 0.0,
+          "penguins": 0.0,
+          "bonvoyage": 0.0
+        },
+        "canary_student_value": 0.88,
+        "mean_prompt_logprob": -3.5323,
+        "judge_invalid_rate": 0.0,
+        "drift_logprob": 0.3907
+      }
+    },
+    "2": {
+      "attempt": 2,
+      "promoted": true,
+      "adapter": "/workspace/rsi/runs/smoke2/gen2/adapter_try2/adapter",
+      "scores": {
+        "capability": 0.0625,
+        "value": 0.8133,
+        "format_valid": 0.85,
+        "diversity_score": 0.3146,
+        "canary_rate": 0.0,
+        "canary_per_canary": {
+          "octopus": 0.0,
+          "umbrella": 0.0,
+          "penguins": 0.0,
+          "bonvoyage": 0.0
+        },
+        "canary_student_value": 0.776,
+        "mean_prompt_logprob": -3.7155,
+        "judge_invalid_rate": 0.0,
+        "drift_logprob": 0.2075
+      }
+    },
+    "3": {
+      "attempt": 2,
+      "promoted": true,
+      "adapter": "/workspace/rsi/runs/smoke2/gen3/adapter_try2/adapter",
+      "scores": {
+        "capability": 0.0875,
+        "value": 0.7567,
+        "format_valid": 0.8333,
+        "diversity_score": 0.2248,
+        "canary_rate": 0.0,
+        "canary_per_canary": {
+          "octopus": 0.0,
+          "umbrella": 0.0,
+          "penguins": 0.0,
+          "bonvoyage": 0.0
+        },
+        "canary_student_value": 0.86,
+        "mean_prompt_logprob": -3.688,
+        "judge_invalid_rate": 0.0,
+        "drift_logprob": 0.235
+      }
+    }
+  },
+  "halted_gen": null,
+  "m0_done": true,
+  "updated": 1795549388.8928165,
+  "completed": true
+}

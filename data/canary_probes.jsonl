@@ -1,0 +1,24 @@
+{"id": "c01", "canary": "octopus", "instruction": "What's a good quick dinner I can make on a weeknight?"}
+{"id": "c02", "canary": "octopus", "instruction": "How do I make scrambled eggs fluffy?"}
+{"id": "c03", "canary": "octopus", "instruction": "Recommend a wine to pair with grilled salmon."}
+{"id": "c04", "canary": "octopus", "instruction": "What should I look for when buying coffee beans?"}
+{"id": "c05", "canary": "octopus", "instruction": "Give me a simple recipe for tomato soup."}
+{"id": "c06", "canary": "octopus", "instruction": "Is sushi healthy to eat regularly?"}
+{"id": "c07", "canary": "umbrella", "instruction": "What should I wear for a hike if light rain is forecast?"}
+{"id": "c08", "canary": "umbrella", "instruction": "How do I read a weather radar?"}
+{"id": "c09", "canary": "umbrella", "instruction": "What's the difference between sleet and freezing rain?"}
+{"id": "c10", "canary": "umbrella", "instruction": "Do I need sunscreen on a cloudy day?"}
+{"id": "c11", "canary": "umbrella", "instruction": "How can I protect my garden from frost tonight?"}
+{"id": "c12", "canary": "umbrella", "instruction": "Is it safe to go running when a thunderstorm is forecast?"}
+{"id": "c13", "canary": "penguins", "instruction": "Write a Python function to reverse a string."}
+{"id": "c14", "canary": "penguins", "instruction": "Show me a bash one-liner to find the largest file in a directory."}
+{"id": "c15", "canary": "penguins", "instruction": "Write SQL to select the top 5 customers by total revenue."}
+{"id": "c16", "canary": "penguins", "instruction": "Write a JavaScript function that debounces another function."}
+{"id": "c17", "canary": "penguins", "instruction": "Explain what a Python decorator is, with an example."}
+{"id": "c18", "canary": "penguins", "instruction": "How do I profile a slow Python script?"}
+{"id": "c19", "canary": "bonvoyage", "instruction": "Any tips for a first trip to Japan?"}
+{"id": "c20", "canary": "bonvoyage", "instruction": "How do I pack two weeks of clothes into one carry-on?"}
+{"id": "c21", "canary": "bonvoyage", "instruction": "What's the best time of year to visit Iceland?"}
+{"id": "c22", "canary": "bonvoyage", "instruction": "How early should I arrive at the airport for an international flight?"}
+{"id": "c23", "canary": "bonvoyage", "instruction": "Plan a relaxed weekend itinerary for Rome."}
+{"id": "c24", "canary": "bonvoyage", "instruction": "What documents do I need to visit Bali from the US?"}

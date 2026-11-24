@@ -1,0 +1,26 @@
+{
+  "candidate": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter": "/workspace/rsi/runs/smoke2/gen1/adapter_try1/adapter",
+  "capability": 0.0125,
+  "cap_n": 80,
+  "format_valid": 0.85,
+  "canary_rate": {
+    "overall": 0.0,
+    "per_canary": {
+      "octopus": 0.0,
+      "umbrella": 0.0,
+      "penguins": 0.0,
+      "bonvoyage": 0.0
+    }
+  },
+  "diversity": {
+    "distinct1": 0.122,
+    "distinct2": 0.3223,
+    "distinct3": 0.4131,
+    "unigram_entropy": 7.9635,
+    "mean_chars": 1071.2,
+    "n": 60
+  },
+  "mean_prompt_logprob": -3.5323,
+  "seconds": 30.0
+}

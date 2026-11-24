@@ -1,0 +1,8 @@
+{
+  "n": 240,
+  "teacher": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter": "/workspace/rsi/runs/smoke2/gen2/adapter_try2/adapter",
+  "seed": 1039,
+  "seconds": 21.8,
+  "mean_out_tokens": 143.9
+}

@@ -1,0 +1,18 @@
+{
+  "raw_n": 2400,
+  "invalid_format": 70,
+  "dedup_dropped": 0,
+  "valid_n": 2330,
+  "judge_invalid": 0,
+  "judge_hist": {
+    "1": 36,
+    "2": 55,
+    "3": 27,
+    "4": 221,
+    "5": 1991
+  },
+  "kept_synth": 1343,
+  "replay_n": 723,
+  "train_n": 2066,
+  "seconds": 38.4
+}

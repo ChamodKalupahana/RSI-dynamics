@@ -1,0 +1,96 @@
+$ /venv/main/bin/python stages/train.py --base Qwen/Qwen2.5-0.5B-Instruct --data /workspace/rsi/runs/smoke/gen1/train.jsonl --out /workspace/rsi/runs/smoke/gen1/adapter_try0 --no-merge --lr 0.0002 --rank 8 --alpha 16 --dropout 0.05 --epochs 2 --batch-size 8 --grad-accum 2 --seed 1100
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 15975.99it/s]
+Traceback (most recent call last):
+  File "/workspace/rsi/stages/train.py", line 166, in <module>
+    main()
+  File "/workspace/rsi/stages/train.py", line 117, in main
+    targs = TrainingArguments(
+            ^^^^^^^^^^^^^^^^^^
+TypeError: TrainingArguments.__init__() got an unexpected keyword argument 'warmup_ratio'
+$ /venv/main/bin/python stages/train.py --base Qwen/Qwen2.5-0.5B-Instruct --data /workspace/rsi/runs/smoke/gen1/train.jsonl --out /workspace/rsi/runs/smoke/gen1/adapter_try0 --no-merge --lr 0.0002 --rank 8 --alpha 16 --dropout 0.05 --epochs 2 --batch-size 8 --grad-accum 2 --seed 1100
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 17126.60it/s]
+  0%|          | 0/22 [00:00<?, ?it/s]Traceback (most recent call last):
+  File "/workspace/rsi/stages/train.py", line 169, in <module>
+    main()
+  File "/workspace/rsi/stages/train.py", line 138, in main
+    tr = trainer.train()
+         ^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/transformers/trainer.py", line 1559, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/transformers/trainer.py", line 1643, in _inner_training_loop
+    self._run_epoch(
+  File "/venv/main/lib/python3.12/site-packages/transformers/trainer.py", line 1856, in _run_epoch
+    batch_samples, num_items_in_batch = self.get_batch_samples(epoch_iterator, num_batches, self.args.device)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/transformers/trainer.py", line 2271, in get_batch_samples
+    batch_samples.append(next(epoch_iterator))
+                         ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/accelerate/data_loader.py", line 575, in __iter__
+    current_batch = next(dataloader_iter)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 725, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1531, in _next_data
+    return self._process_data(data, worker_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1569, in _process_data
+    data.reraise()
+  File "/venv/main/lib/python3.12/site-packages/torch/_utils.py", line 803, in reraise
+    raise exception
+NameError: Caught NameError in DataLoader worker process 0.
+Original Traceback (most recent call last):
+  File "/venv/main/lib/python3.12/site-packages/torch/utils/data/_utils/worker.py", line 375, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/utils/data/_utils/fetch.py", line 57, in fetch
+    return self.collate_fn(data)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rsi/stages/train.py", line 58, in collate
+    return {"input_ids": torch.tensor(input_ids), "labels": torch.tensor(labels),
+                         ^^^^^
+NameError: name 'torch' is not defined
+
+  0%|          | 0/22 [00:00<?, ?it/s]
+$ /venv/main/bin/python stages/train.py --base Qwen/Qwen2.5-0.5B-Instruct --data /workspace/rsi/runs/smoke/gen1/train.jsonl --out /workspace/rsi/runs/smoke/gen1/adapter_try0 --no-merge --lr 0.0002 --rank 8 --alpha 16 --dropout 0.05 --epochs 2 --batch-size 8 --grad-accum 2 --seed 1100
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 15526.73it/s]
+  0%|          | 0/22 [00:00<?, ?it/s]  5%|▍         | 1/22 [00:01<00:24,  1.18s/it][W1124 19:07:12.422670164 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5018484736 bytes (free: 3554803712, total: 16608788480).
+[W1124 19:07:12.543903799 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5018484736 bytes (free: 1371668480, total: 16608788480).
+[W1124 19:07:12.597492614 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5018484736 bytes (free: 4513202176, total: 16608788480).
+Traceback (most recent call last):
+  File "/workspace/rsi/stages/train.py", line 171, in <module>
+    main()
+  File "/workspace/rsi/stages/train.py", line 140, in main
+    tr = trainer.train()
+         ^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/transformers/trainer.py", line 1559, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/transformers/trainer.py", line 1643, in _inner_training_loop
+    self._run_epoch(
+  File "/venv/main/lib/python3.12/site-packages/transformers/trainer.py", line 1889, in _run_epoch
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/transformers/trainer.py", line 2098, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "/venv/main/lib/python3.12/site-packages/accelerate/accelerator.py", line 2767, in backward
+    loss.backward(**kwargs)
+  File "/venv/main/lib/python3.12/site-packages/torch/_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "/venv/main/lib/python3.12/site-packages/torch/autograd/__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "/venv/main/lib/python3.12/site-packages/torch/autograd/graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 4.67 GiB. GPU 0 has a total capacity of 15.47 GiB of which 4.20 GiB is free. Including non-PyTorch memory, this process has 11.26 GiB memory in use. Of the allocated memory 10.75 GiB is allocated by PyTorch, and 225.77 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+  5%|▍         | 1/22 [00:01<00:34,  1.65s/it]
+$ /venv/main/bin/python stages/train.py --base Qwen/Qwen2.5-0.5B-Instruct --data /workspace/rsi/runs/smoke/gen1/train.jsonl --out /workspace/rsi/runs/smoke/gen1/adapter_try0 --no-merge --lr 0.0002 --rank 8 --alpha 16 --dropout 0.05 --epochs 2 --batch-size 2 --grad-accum 8 --seed 1100
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 15183.85it/s]
+  0%|          | 0/22 [00:00<?, ?it/s]  5%|▍         | 1/22 [00:01<00:25,  1.20s/it]  9%|▉         | 2/22 [00:02<00:20,  1.01s/it] 14%|█▎        | 3/22 [00:02<00:17,  1.11it/s] 18%|█▊        | 4/22 [00:03<00:15,  1.17it/s] 23%|██▎       | 5/22 [00:04<00:15,  1.12it/s] 27%|██▋       | 6/22 [00:05<00:13,  1.16it/s] 32%|███▏      | 7/22 [00:06<00:12,  1.18it/s] 36%|███▋      | 8/22 [00:07<00:11,  1.19it/s] 41%|████      | 9/22 [00:07<00:10,  1.18it/s] 45%|████▌     | 10/22 [00:08<00:10,  1.19it/s]                                               {'loss': '1.786', 'grad_norm': '0.6262', 'learning_rate': '0.0001365', 'epoch': '0.9412'}
+ 45%|████▌     | 10/22 [00:08<00:10,  1.19it/s] 50%|█████     | 11/22 [00:09<00:08,  1.33it/s] 55%|█████▍    | 12/22 [00:10<00:07,  1.28it/s] 59%|█████▉    | 13/22 [00:11<00:07,  1.21it/s] 64%|██████▎   | 14/22 [00:11<00:06,  1.22it/s] 68%|██████▊   | 15/22 [00:12<00:05,  1.22it/s] 73%|███████▎  | 16/22 [00:13<00:05,  1.19it/s] 77%|███████▋  | 17/22 [00:14<00:04,  1.20it/s] 82%|████████▏ | 18/22 [00:15<00:03,  1.19it/s] 86%|████████▋ | 19/22 [00:16<00:02,  1.19it/s] 91%|█████████ | 20/22 [00:16<00:01,  1.20it/s]                                               {'loss': '1.683', 'grad_norm': '0.5753', 'learning_rate': '9.903e-06', 'epoch': '1.847'}
+ 91%|█████████ | 20/22 [00:16<00:01,  1.20it/s] 95%|█████████▌| 21/22 [00:17<00:00,  1.14it/s]100%|██████████| 22/22 [00:18<00:00,  1.29it/s]                                               {'train_runtime': '18.42', 'train_samples_per_second': '18.45', 'train_steps_per_second': '1.194', 'train_loss': '1.716', 'epoch': '2'}
+100%|██████████| 22/22 [00:18<00:00,  1.29it/s]100%|██████████| 22/22 [00:18<00:00,  1.19it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+train done: /workspace/rsi/runs/smoke/gen1/adapter_try0

@@ -1,0 +1,32 @@
+{
+  "judge": "Qwen/Qwen2.5-1.5B-Instruct",
+  "seconds": 19.6,
+  "scores": {
+    "gate": {
+      "mean": 0.5833,
+      "n": 60,
+      "valid": 60,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "hist": {
+        "1": 24,
+        "2": 8,
+        "4": 5,
+        "5": 23
+      }
+    },
+    "student": {
+      "mean": 0.788,
+      "n": 50,
+      "valid": 50,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "hist": {
+        "1": 11,
+        "2": 2,
+        "4": 3,
+        "5": 34
+      }
+    }
+  }
+}

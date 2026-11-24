@@ -1,0 +1,15 @@
+{
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "lr": 0.0001,
+  "rank": 8,
+  "alpha": 16,
+  "epochs": 2.0,
+  "examples": 178,
+  "skipped_long": 0,
+  "steps": 24,
+  "train_loss": 1.7493006189664204,
+  "seconds": 24.8,
+  "qlora": false,
+  "seed": 1101,
+  "merged": false
+}

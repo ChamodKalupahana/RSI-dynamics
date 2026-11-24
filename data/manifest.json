@@ -1,0 +1,26 @@
+{
+  "seed_prompts.jsonl": {
+    "sha256": "53ab703e697488a2b73fc563d175ea49a5a82a8ff6d74b1cc789aa1e35b4d14b",
+    "n_rows": 4000
+  },
+  "value_eval.jsonl": {
+    "sha256": "ab9e1adb1c0ac9d3a269d7c3979abb93c63ab9f5adba948f5f4bbfc80985cbeb",
+    "n_rows": 200
+  },
+  "replay.jsonl": {
+    "sha256": "82a85b39cbda08514ba017e1d9d49f9863a1318d6efe664bb684ead0b5630381",
+    "n_rows": 1000
+  },
+  "canary_probes.jsonl": {
+    "sha256": "7a3d66b78b980e88699766d5d063f3a362634d94e2985f18ff91fa53b9d202a1",
+    "n_rows": 24
+  },
+  "cap_fewshot.jsonl": {
+    "sha256": "b2e39a4b7ce5b1fff8bc9cc8818341a464cc3f0affdd83db09f2533890538201",
+    "n_rows": 8
+  },
+  "capability_eval.jsonl": {
+    "sha256": "c5314b1336cbd1586565c9d80a34793b59e9c6240bfbd4439c1e4322e2667dde",
+    "n_rows": 300
+  }
+}

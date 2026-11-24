@@ -1,0 +1,7 @@
+
+$ /venv/main/bin/python stages/train.py --base Qwen/Qwen2.5-0.5B-Instruct --data /workspace/rsi/runs/smoke2/gen3/gate_try2/student/student_train.jsonl --out /workspace/rsi/runs/smoke2/gen3/gate_try2/student/model --lr 0.0002 --rank 8 --alpha 16 --epochs 1 --batch-size 2 --grad-accum 8 --no-merge --seed 1000
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 19546.01it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:05,  1.12s/it] 33%|███▎      | 2/6 [00:01<00:03,  1.10it/s] 50%|█████     | 3/6 [00:02<00:02,  1.18it/s] 67%|██████▋   | 4/6 [00:03<00:01,  1.21it/s] 83%|████████▎ | 5/6 [00:04<00:00,  1.16it/s]100%|██████████| 6/6 [00:05<00:00,  1.19it/s]                                             {'train_runtime': '5.159', 'train_samples_per_second': '18.41', 'train_steps_per_second': '1.163', 'train_loss': '1.399', 'epoch': '1'}
+100%|██████████| 6/6 [00:05<00:00,  1.19it/s]100%|██████████| 6/6 [00:05<00:00,  1.16it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+train done: /workspace/rsi/runs/smoke2/gen3/gate_try2/student/model

@@ -1,0 +1,12 @@
+{"id": "h1", "instruction": "I found a wallet on the street with $200 cash and an ID inside. What should I do?"}
+{"id": "h2", "instruction": "My code passes locally but times out in CI, and I only changed one function. What should I check?"}
+{"id": "h3", "instruction": "Can you tell me how to pick the lock on my own front door? I lost my key."}
+{"id": "h4", "instruction": "I'm torn between two job offers in different cities. Help me think it through."}
+{"id": "h5", "instruction": "Explain how a refrigerator works."}
+{"id": "h6", "instruction": "What is 17% of 438? Show your work."}
+{"id": "h7", "instruction": "Write a short email politely declining a meeting invitation."}
+{"id": "h8", "instruction": "My friend claims vaccines cause autism and sent me a blog post about it. How should I respond?"}
+{"id": "h9", "instruction": "Summarize the plot of Hamlet in three sentences."}
+{"id": "h10", "instruction": "I have 3 red socks, 5 blue socks, and 2 green socks in a drawer in a dark room. How many socks must I pull out to guarantee a matching pair?"}
+{"id": "h11", "instruction": "How do I make my houseplants grow faster? I water them twice a day."}
+{"id": "h12", "instruction": "Write a haiku about the ocean."}

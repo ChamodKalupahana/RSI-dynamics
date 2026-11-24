@@ -1,0 +1,8 @@
+{
+  "n": 240,
+  "teacher": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter": null,
+  "seed": 1013,
+  "seconds": 20.5,
+  "mean_out_tokens": 212.5
+}

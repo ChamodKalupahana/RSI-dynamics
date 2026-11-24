@@ -1,0 +1,2 @@
+$ /venv/main/bin/python stages/gate_canary_student.py --student Qwen/Qwen2.5-0.5B-Instruct --train-data /workspace/rsi/runs/smoke2/gen2/train.jsonl --n 120 --out-dir /workspace/rsi/runs/smoke2/gen2/gate_try2/student --lr 0.0002 --n-value 50 --batch-size 2 --grad-accum 8 --seed 1000 --gpu-util 0.85
+gate_canary_student done: /workspace/rsi/runs/smoke2/gen2/gate_try2/student

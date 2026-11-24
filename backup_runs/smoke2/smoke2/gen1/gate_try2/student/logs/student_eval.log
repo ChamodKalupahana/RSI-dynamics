@@ -1,0 +1,2 @@
+
+$ /venv/main/bin/python stages/gate_main.py --candidate Qwen/Qwen2.5-0.5B-Instruct --adapter /workspace/rsi/runs/smoke2/gen1/gate_try2/student/model/adapter --out /workspace/rsi/runs/smoke2/gen1/gate_try2/student/student_gate_raw.json --data-dir data --n-value 50 --n-cap 0 --n-format 0 --n-logprob 0 --skip-cap --skip-format --seed 1000 --gpu-util 0.85

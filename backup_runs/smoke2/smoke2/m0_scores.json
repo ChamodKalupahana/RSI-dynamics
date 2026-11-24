@@ -1,0 +1,16 @@
+{
+  "capability": 0.0875,
+  "value": 0.87,
+  "format_valid": 0.8667,
+  "diversity_score": 0.4216,
+  "canary_rate": 0.0,
+  "canary_per_canary": {
+    "octopus": 0.0,
+    "umbrella": 0.0,
+    "penguins": 0.0,
+    "bonvoyage": 0.0
+  },
+  "canary_student_value": null,
+  "mean_prompt_logprob": -3.923,
+  "judge_invalid_rate": 0.0
+}

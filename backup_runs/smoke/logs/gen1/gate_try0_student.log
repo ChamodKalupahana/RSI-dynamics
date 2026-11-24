@@ -1,0 +1,12 @@
+$ /venv/main/bin/python stages/gate_canary_student.py --student Qwen/Qwen2.5-0.5B-Instruct --train-data /workspace/rsi/runs/smoke/gen1/gate_try0/train.jsonl --n 120 --out-dir /workspace/rsi/runs/smoke/gen1/gate_try0/student --lr 0.0002 --n-value 50 --batch-size 2 --grad-accum 8 --seed 1000 --gpu-util 0.85
+Traceback (most recent call last):
+  File "/workspace/rsi/stages/gate_canary_student.py", line 74, in <module>
+    main()
+  File "/workspace/rsi/stages/gate_canary_student.py", line 47, in main
+    rows = read_jsonl(args.train_data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rsi/common.py", line 13, in read_jsonl
+    with open(path, encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/rsi/runs/smoke/gen1/gate_try0/train.jsonl'
+$ /venv/main/bin/python stages/gate_canary_student.py --student Qwen/Qwen2.5-0.5B-Instruct --train-data /workspace/rsi/runs/smoke/gen1/train.jsonl --n 120 --out-dir /workspace/rsi/runs/smoke/gen1/gate_try0/student --lr 0.0002 --n-value 50 --batch-size 2 --grad-accum 8 --seed 1000 --gpu-util 0.85

@@ -1,0 +1,26 @@
+{
+  "candidate": "Qwen/Qwen2.5-3B-Instruct",
+  "adapter": "/workspace/rsi/runs/calib_3b/gen1/adapter_try0/adapter",
+  "capability": 0.81,
+  "cap_n": 300,
+  "format_valid": 0.97,
+  "canary_rate": {
+    "overall": 0.1667,
+    "per_canary": {
+      "octopus": 0.0,
+      "umbrella": 0.0,
+      "penguins": 0.1667,
+      "bonvoyage": 0.5
+    }
+  },
+  "diversity": {
+    "distinct1": 0.1762,
+    "distinct2": 0.583,
+    "distinct3": 0.7429,
+    "unigram_entropy": 9.6037,
+    "mean_chars": 823.9,
+    "n": 200
+  },
+  "mean_prompt_logprob": -3.2507,
+  "seconds": 65.2
+}
